@@ -1,5 +1,7 @@
 # phil/highlight-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/highlight-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/highlight-bundle)
+
 **Code coloured on the server in a Symfony application: in UJO documents, in templates, with a theme ready to link.**
 
 phil/highlight-bundle puts `phil/highlight` in a Symfony application. It registers the `Highlighter` as a service,
@@ -67,7 +69,7 @@ phil_highlight:
 
 ## Requirements
 
-PHP 8.5 or later, Symfony 8.2 and `phil/highlight`. Twig 3.21, for the filter; `phil/ujo-bundle`, for the code
+PHP 8.5 or later, Symfony 8.2 and `phil/highlight`. Twig 3.32.1, for the filter; `phil/ujo-bundle`, for the code
 blocks of UJO documents; `symfony/asset-mapper`, for the stylesheet.
 
 ## Contributing

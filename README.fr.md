@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=8a1ed0c589fcf27ade1c170ebb643d32795698d0b9f1631da9ed356039766b03 -->
+<!-- phil-dev source-sha256=b35913263c2a2cb4e1e44fb7df17bc4fea7f65b5e3d7b15678ff8a387a08d7f2 -->
 # phil/highlight-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/highlight-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/highlight-bundle)
 
 **Du code coloré sur le serveur dans une application Symfony : dans les documents UJO, dans les gabarits, avec un thème
 prêt à lier.**
@@ -69,7 +71,7 @@ phil_highlight:
 
 ## Prérequis
 
-PHP 8.5 ou plus récent, Symfony 8.2 et `phil/highlight`. Twig 3.21, pour le filtre ; `phil/ujo-bundle`, pour les blocs
+PHP 8.5 ou plus récent, Symfony 8.2 et `phil/highlight`. Twig 3.32.1, pour le filtre ; `phil/ujo-bundle`, pour les blocs
 de code des documents UJO ; `symfony/asset-mapper`, pour la feuille de style.
 
 ## Contribuer
